@@ -1,0 +1,40 @@
+// Apto Nacionalidad — Règles de sécurité Cloud Firestore
+// Projet : apto-nacionalidad
+// À publier dans la console Firebase (Firestore Database > Règles)
+// pour que le formulaire de la landing puisse écrire dans « leads ».
+//
+// Principe : création publique d'un lead strictement validé,
+// tout le reste (lecture, modification, suppression, autres
+// collections) est refusé.
+
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /leads/{leadId} {
+      // Création autorisée uniquement si le document a exactement
+      // la forme écrite par la landing (voir index.html) :
+      // un email chaîne non vide de 200 caractères maximum,
+      // et aucun champ supplémentaire.
+      allow create: if request.resource.data.keys()
+                        .hasOnly(['email', 'examDate', 'score', 'lang', 'source', 'createdAt'])
+                    && request.resource.data.email is string
+                    && request.resource.data.email.size() > 0
+                    && request.resource.data.email.size() <= 200
+                    && request.resource.data.examDate is string
+                    && request.resource.data.score is number
+                    && request.resource.data.lang is string
+                    && request.resource.data.source == 'landing-quiz'
+                    && request.resource.data.createdAt == request.time;
+
+      // Aucune lecture, modification ou suppression publique.
+      allow read, update, delete: if false;
+    }
+
+    // Tout le reste de la base est fermé.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
