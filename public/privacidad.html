@@ -17,19 +17,19 @@
     --radio:16px; --sombra:0 10px 30px rgba(14,34,71,.10);
   }
   *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:"Inter",-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--fondo);color:var(--tinta);line-height:1.6;font-size:17px}
+  body{font-family:"Inter",-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--fondo);color:var(--tinta);line-height:1.6;font-size:17px;overflow-x:clip}
   h1,h2,.logo,.btn{font-family:"Sora","Inter",-apple-system,sans-serif}
   .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
   header{position:sticky;top:0;background:var(--bleu-fonce);box-shadow:0 2px 14px rgba(14,34,71,.28);z-index:50}
   .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:12px}
-  .logo{font-weight:700;font-size:1.25rem;letter-spacing:-.02em;color:#fff;text-decoration:none}
+  .logo{font-weight:700;font-size:1.25rem;letter-spacing:-.02em;color:#fff;text-decoration:none;min-width:0}
   .logo .a{color:var(--or)} .logo .n{color:#fff}
   .logo small{display:block;font-size:.68rem;font-weight:600;color:var(--clair);letter-spacing:.08em;text-transform:uppercase}
-  .langsel{display:flex;gap:6px}
+  .langsel{display:flex;gap:6px;flex:none}
   .langsel button{border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff;border-radius:999px;padding:6px 16px;min-height:44px;min-width:52px;font-weight:600;cursor:pointer;font-size:.9rem;font-family:inherit}
   .langsel button.on{background:var(--or);color:var(--bleu-fonce);border-color:var(--or)}
-  main{max-width:760px;margin:0 auto;padding:44px 20px 10px}
-  h1{font-size:2rem;line-height:1.2;color:var(--bleu-fonce);font-weight:700;margin-bottom:14px}
+  main{max-width:760px;margin:0 auto;padding:44px 24px 10px}
+  h1{font-size:2rem;line-height:1.2;color:var(--bleu-fonce);font-weight:700;margin-bottom:14px;text-wrap:balance}
   h2{font-size:1.22rem;color:var(--bleu-fonce);font-weight:700;margin:28px 0 8px}
   main p{margin-bottom:12px}
   main a{color:var(--bleu);font-weight:600}
@@ -39,9 +39,11 @@
   footer .disc{max-width:720px;margin:0 auto 12px;background:#FBF0D0;border:1px solid var(--or);border-radius:12px;padding:12px 16px;color:var(--tinta)}
   footer .disc a{color:var(--bleu);font-weight:600}
   footer .legal-links{margin-top:12px}
-  footer .legal-links a{color:var(--bleu);font-weight:600;text-decoration:none;margin:0 6px;padding:6px 4px;display:inline-block}
+  footer .legal-links a{color:var(--bleu);font-weight:600;text-decoration:none;margin:0 6px;padding:11px 8px;display:inline-block}
+  :focus-visible{outline:3px solid var(--or);outline-offset:2px}
   footer .legal-links a:hover{text-decoration:underline}
-  @media (max-width:560px){ h1{font-size:1.65rem} main{padding-top:32px} }
+  @media (max-width:560px){ h1{font-size:1.65rem} main{padding-top:32px} .wrap{padding:0 24px} .logo{font-size:1.08rem} .logo small{font-size:.62rem;letter-spacing:.04em} .langsel button{padding:6px 13px} }
+  @media (max-width:420px){ .logo small{display:none} }
 </style>
 </head>
 <body>
