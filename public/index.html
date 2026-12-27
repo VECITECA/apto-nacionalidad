@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Apto Nacionalidad — Preparación CCSE + DELE A2</title>
-<meta name="description" content="Preparación combinada CCSE + DELE A2 para la nacionalidad española. Audio primero, explicaciones en español, français y English, plan hasta tu fecha de examen. Pago único: 24,99 €.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E2247'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='36' font-weight='700' fill='%23F0A500' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<title>Ruta Nacionalidad — Test CCSE y DELE A2 | Examen de nacionalidad española</title>
+<meta name="description" content="Ruta Nacionalidad: preparación combinada para el examen de nacionalidad española. Test CCSE gratuito y entrenamiento DELE A2 en audio, explicaciones en español, français y English, y un plan hasta tu fecha de examen. Pago único: 24,99 €.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E2247'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='36' font-weight='700' fill='%23F0A500' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
@@ -112,7 +112,7 @@
 
 <header>
   <div class="wrap nav">
-    <div class="logo"><span class="a">Apto</span> <span class="n">Nacionalidad</span>
+    <div class="logo"><span class="a">Ruta</span> <span class="n">Nacionalidad</span>
       <small data-i18n="tagline">CCSE + DELE A2 · En un solo plan</small></div>
     <div class="langsel">
       <button type="button" id="btn-es" class="on" aria-pressed="true" aria-label="Español" onclick="setLang('es')">ES</button>
@@ -198,7 +198,7 @@
     <h2 data-i18n="pre_t">La preparación completa</h2>
     <p class="lead" data-i18n="pre_lead">Todo lo necesario para llegar al examen tranquilo, en un solo pago. Sin mensualidades, sin renovaciones sorpresa.</p>
     <div class="price-card">
-      <h3 data-i18n="pc_t">Apto Nacionalidad · Combinado CCSE + DELE A2</h3>
+      <h3 data-i18n="pc_t">Ruta Nacionalidad · Combinado CCSE + DELE A2</h3>
       <div class="p">24,99 € <small data-i18n="pc_once">/ pago único, hasta tu examen</small></div>
       <ul>
         <li data-i18n="pc_1">Las 300 preguntas oficiales del CCSE con explicaciones en ES, FR y EN</li>
@@ -217,14 +217,14 @@
 <footer>
   <div class="wrap">
     <div class="disc" data-i18n="disc2">Sitio independiente, sin afiliación con el Instituto Cervantes ni con ningún organismo oficial. CCSE y DELE son programas del Instituto Cervantes; este sitio es una herramienta de preparación independiente. El manual oficial del CCSE es gratuito en cervantes.org.</div>
-    <p>© 2026 Apto Nacionalidad · <span data-i18n="foot">Proyecto en fase de validación</span></p>
+    <p>© 2026 Ruta Nacionalidad · <span data-i18n="foot">Proyecto en fase de validación</span></p>
     <p class="legal-links"><a href="aviso-legal.html" data-i18n="foot_legal">Aviso legal</a> · <a href="privacidad.html" data-i18n="foot_priv">Privacidad</a></p>
   </div>
 </footer>
 
 <script>
 /* ============================================================
-   APTO NACIONALIDAD — Prototype de validation
+   RUTA NACIONALIDAD — Prototype de validation
    ------------------------------------------------------------
    BACKEND FIREBASE BRANCHÉ (projet « apto-nacionalidad ») :
    Le formulaire d'inscription (email + date d'examen, score du
@@ -305,7 +305,7 @@ const QUESTIONS = [
 ];
 
 const I18N = {
-  es:{ tagline:"CCSE + DELE A2 · En un solo plan",
+  es:{ docTitle:"Ruta Nacionalidad — Test CCSE y DELE A2 | Examen de nacionalidad española", tagline:"CCSE + DELE A2 · En un solo plan",
     badge:'Preparación <b>combinada</b> · CCSE + DELE A2',
     h1:'Aprueba los <span class="hl">dos exámenes</span> de la nacionalidad española, con un solo plan',
     sub:"Entrenamiento audio primero, explicaciones en español, français y English, y un plan personalizado hasta la fecha de tu examen. Sin suscripciones trampa: un único pago.",
@@ -325,7 +325,7 @@ const I18N = {
     f_btn:"Recibir mi resultado detallado y avisarme del lanzamiento",
     pre_t:"La preparación completa",
     pre_lead:"Todo lo necesario para llegar al examen tranquilo, en un solo pago. Sin mensualidades, sin renovaciones sorpresa.",
-    pc_t:"Apto Nacionalidad · Combinado CCSE + DELE A2", pc_once:"/ pago único, hasta tu examen",
+    pc_t:"Ruta Nacionalidad · Combinado CCSE + DELE A2", pc_once:"/ pago único, hasta tu examen",
     pc_1:"Las 300 preguntas oficiales del CCSE con explicaciones en ES, FR y EN",
     pc_2:"Entrenamiento DELE A2 en audio: comprensión auditiva y expresión oral",
     pc_3:"Exámenes blancos cronometrados: 25 preguntas en 45 minutos",
@@ -347,9 +347,9 @@ const I18N = {
     msg_mid:"Buena base. Te falta ordenar el estudio y practicar en condiciones reales: para eso es el plan combinado.",
     msg_low:"Es normal al principio: casi todo el mundo empieza así. La buena noticia: las 300 preguntas son públicas y se pueden dominar con un plan.",
     f_sending:"Enviando…",
-    f_success:"¡Registro confirmado! Tu resultado detallado queda asociado a tu correo y te avisaremos en cuanto Apto Nacionalidad esté disponible.",
+    f_success:"¡Registro confirmado! Tu resultado detallado queda asociado a tu correo y te avisaremos en cuanto Ruta Nacionalidad esté disponible.",
     f_error:"No se ha podido enviar tu registro (sin conexión o servicio no disponible). Lo hemos guardado en este dispositivo para que no lo pierdas; inténtalo de nuevo en un momento." },
-  fr:{ tagline:"CCSE + DELE A2 · En un seul plan",
+  fr:{ docTitle:"Ruta Nacionalidad — Test CCSE et DELE A2 | Examen de nationalité espagnole", tagline:"CCSE + DELE A2 · En un seul plan",
     badge:'Préparation <b>combinée</b> · CCSE + DELE A2',
     h1:'Réussis les <span class="hl">deux examens</span> de la nationalité espagnole, avec un seul plan',
     sub:"Entraînement audio d'abord, explications en español, français et English, et un plan personnalisé jusqu'à la date de ton examen. Sans abonnement piège : un seul paiement.",
@@ -369,7 +369,7 @@ const I18N = {
     f_btn:"Recevoir mon résultat détaillé et être prévenu du lancement",
     pre_t:"La préparation complète",
     pre_lead:"Tout ce qu'il faut pour arriver serein à l'examen, en un seul paiement. Sans mensualités, sans renouvellement surprise.",
-    pc_t:"Apto Nacionalidad · Combiné CCSE + DELE A2", pc_once:"/ paiement unique, jusqu'à ton examen",
+    pc_t:"Ruta Nacionalidad · Combiné CCSE + DELE A2", pc_once:"/ paiement unique, jusqu'à ton examen",
     pc_1:"Les 300 questions officielles du CCSE avec explications en ES, FR et EN",
     pc_2:"Entraînement DELE A2 en audio : compréhension orale et expression orale",
     pc_3:"Examens blancs chronométrés : 25 questions en 45 minutes",
@@ -391,7 +391,7 @@ const I18N = {
     msg_mid:"Bonne base. Il te reste à organiser l'étude et à t'entraîner en conditions réelles : c'est le rôle du plan combiné.",
     msg_low:"C'est normal au début : presque tout le monde commence ainsi. Bonne nouvelle : les 300 questions sont publiques et peuvent se maîtriser avec un plan.",
     f_sending:"Envoi en cours…",
-    f_success:"Inscription confirmée ! Ton résultat détaillé est associé à ton e-mail et nous te préviendrons dès qu'Apto Nacionalidad sera disponible.",
+    f_success:"Inscription confirmée ! Ton résultat détaillé est associé à ton e-mail et nous te préviendrons dès qu'Ruta Nacionalidad sera disponible.",
     f_error:"Ton inscription n'a pas pu être envoyée (pas de connexion ou service indisponible). Nous l'avons gardée sur cet appareil pour ne pas la perdre ; réessaie dans un instant." }
 };
 
@@ -407,6 +407,7 @@ function finalMsg(){ return score >= 7 ? t('msg_good') : (score >= 4 ? t('msg_mi
 function setLang(l){
   lang = l;
   document.documentElement.lang = l;
+  if (I18N[l].docTitle) document.title = I18N[l].docTitle;
   document.getElementById('btn-es').classList.toggle('on', l==='es');
   document.getElementById('btn-fr').classList.toggle('on', l==='fr');
   document.getElementById('btn-es').setAttribute('aria-pressed', l==='es' ? 'true' : 'false');
