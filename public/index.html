@@ -32,8 +32,8 @@
   .langsel button.on{background:var(--or);color:var(--bleu-fonce);border-color:var(--or)}
   /* Hero */
   .hero{padding:60px 0 44px;text-align:center}
-  .badge{display:inline-flex;align-items:center;gap:9px;font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bleu);text-align:center}
-  .badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--or);flex:none}
+  .badge{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bleu);text-align:center}
+  .badge::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--or);vertical-align:2px;margin-right:9px}
   .badge b{color:var(--bleu-fonce)}
   h1{font-size:2.35rem;line-height:1.18;letter-spacing:-.02em;margin:18px auto 16px;max-width:760px;color:var(--bleu-fonce);font-weight:700;text-wrap:balance}
   h1 .hl{background:linear-gradient(transparent 62%,rgba(240,165,0,.55) 62%)}
@@ -49,7 +49,8 @@
   .hp:nth-child(even) .hp-ico{background:#FBF0D2}
   .hp-txt{font-size:.93rem;font-weight:600;color:var(--tinta);line-height:1.35}
   .price-anchor{margin-top:30px;font-size:.95rem;color:var(--gris)}
-  .price-anchor b{color:var(--bleu);font-size:1.15rem}
+  .price-anchor b{color:var(--bleu);font-size:1.15rem;white-space:nowrap}
+  .nw{white-space:nowrap}
   /* Disclaimer */
   .disclaimer{max-width:760px;margin:26px auto 0;background:#FBF0D0;border:1px solid var(--or);border-radius:12px;padding:12px 16px;font-size:.86rem;color:var(--tinta);text-align:center}
   /* Sections */
@@ -142,7 +143,7 @@
     <div class="hp"><span class="hp-ico" aria-hidden="true">🎧</span><span class="hp-txt" data-i18n="p1">Audio primero</span></div>
     <div class="hp"><span class="hp-ico" aria-hidden="true">🌍</span><span class="hp-txt" data-i18n="p2">ES · FR · EN</span></div>
     <div class="hp"><span class="hp-ico" aria-hidden="true">📅</span><span class="hp-txt" data-i18n="p3">Plan hasta tu examen</span></div>
-    <div class="hp"><span class="hp-ico" aria-hidden="true">💶</span><span class="hp-txt" data-i18n="p4">Pago único: 24,99 €</span></div>
+    <div class="hp"><span class="hp-ico" aria-hidden="true">💶</span><span class="hp-txt" data-i18n="p4">Pago único: <span class="nw">24,99 €</span></span></div>
   </div>
   <p class="price-anchor" data-i18n="anchor">Repetir los dos exámenes cuesta más de <b>220 €</b> en tasas. Prepararte bien cuesta <b>24,99 €</b>, una sola vez.</p>
   <div class="disclaimer" data-i18n="disc1">⚠️ Sitio independiente, en fase de validación. Sin afiliación con el Instituto Cervantes ni con ningún organismo oficial. Las preguntas del test gratuito proceden del manual oficial público del CCSE.</div>
@@ -208,7 +209,7 @@
     <p class="lead" data-i18n="pre_lead">Todo lo necesario para llegar al examen tranquilo, en un solo pago. Sin mensualidades, sin renovaciones sorpresa.</p>
     <div class="price-card">
       <h3 data-i18n="pc_t">Ruta Nacionalidad · Combinado CCSE + DELE A2</h3>
-      <div class="p">24,99 € <small data-i18n="pc_once">/ pago único, hasta tu examen</small></div>
+      <div class="p"><span class="nw">24,99 €</span> <small data-i18n="pc_once">/ pago único, hasta tu examen</small></div>
       <ul>
         <li data-i18n="pc_1">Las 300 preguntas oficiales del CCSE con explicaciones en ES, FR y EN</li>
         <li data-i18n="pc_2">Entrenamiento DELE A2 en audio: comprensión auditiva y expresión oral</li>
@@ -319,7 +320,7 @@ const I18N = {
     h1:'Aprueba los <span class="hl">dos exámenes</span> de la nacionalidad española, con un solo plan',
     sub:"Entrenamiento audio primero, explicaciones en español, français y English, y un plan personalizado hasta la fecha de tu examen. Sin suscripciones trampa: un único pago.",
     cta1:"Hacer el test gratuito de 10 preguntas", cta2:"Ver la preparación completa",
-    p1:"Audio primero", p2:"ES · FR · EN", p3:"Plan hasta tu examen", p4:"Pago único: 24,99 €",
+    p1:"Audio primero", p2:"ES · FR · EN", p3:"Plan hasta tu examen", p4:"Pago único: <span class='nw'>24,99 €</span>",
     anchor:'Repetir los dos exámenes cuesta más de <b>220 €</b> en tasas. Prepararte bien cuesta <b>24,99 €</b>, una sola vez.',
     disc1:"⚠️ Sitio independiente, en fase de validación. Sin afiliación con el Instituto Cervantes ni con ningún organismo oficial. Las preguntas del test gratuito proceden del manual oficial público del CCSE.",
     how_t:"¿Por qué un plan combinado?",
@@ -363,7 +364,7 @@ const I18N = {
     h1:'Réussis les <span class="hl">deux examens</span> de la nationalité espagnole, avec un seul plan',
     sub:"Entraînement audio d'abord, explications en español, français et English, et un plan personnalisé jusqu'à la date de ton examen. Sans abonnement piège : un seul paiement.",
     cta1:"Faire le test gratuit de 10 questions", cta2:"Voir la préparation complète",
-    p1:"Audio d'abord", p2:"ES · FR · EN", p3:"Plan jusqu'à ton examen", p4:"Paiement unique : 24,99 €",
+    p1:"Audio d'abord", p2:"ES · FR · EN", p3:"Plan jusqu'à ton examen", p4:"Paiement unique : <span class='nw'>24,99 €</span>",
     anchor:'Repasser les deux examens coûte plus de <b>220 €</b> de frais. Bien te préparer coûte <b>24,99 €</b>, une seule fois.',
     disc1:"⚠️ Site indépendant, en phase de validation. Sans affiliation avec l'Instituto Cervantes ni aucun organisme officiel. Les questions du test gratuit proviennent du manuel officiel public du CCSE.",
     how_t:"Pourquoi un plan combiné ?",
