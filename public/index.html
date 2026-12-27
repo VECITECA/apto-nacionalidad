@@ -50,6 +50,7 @@
   .hp-txt{font-size:.93rem;font-weight:600;color:var(--tinta);line-height:1.35}
   .price-anchor{margin-top:30px;font-size:.95rem;color:var(--gris)}
   .price-anchor b{color:var(--bleu);font-size:1.15rem;white-space:nowrap}
+  .soon-ar{margin-top:16px;font-size:.95rem;color:var(--gris);text-align:center}
   .nw{white-space:nowrap}
   /* Disclaimer */
   .disclaimer{max-width:760px;margin:26px auto 0;background:#FBF0D0;border:1px solid var(--or);border-radius:12px;padding:12px 16px;font-size:.86rem;color:var(--tinta);text-align:center}
@@ -145,6 +146,7 @@
     <div class="hp"><span class="hp-ico" aria-hidden="true">📅</span><span class="hp-txt" data-i18n="p3">Plan hasta tu examen</span></div>
     <div class="hp"><span class="hp-ico" aria-hidden="true">💶</span><span class="hp-txt" data-i18n="p4">Pago único: <span class="nw">24,99 €</span></span></div>
   </div>
+  <p class="soon-ar" data-i18n="pronto_ar">Próximamente también en árabe · <span lang="ar" dir="rtl">قريباً بالعربية أيضاً</span></p>
   <p class="price-anchor" data-i18n="anchor">Repetir los dos exámenes cuesta más de <b>220 €</b> en tasas. Prepararte bien cuesta <b>24,99 €</b>, una sola vez.</p>
   <div class="disclaimer" data-i18n="disc1">⚠️ Sitio independiente, en fase de validación. Sin afiliación con el Instituto Cervantes ni con ningún organismo oficial. Las preguntas del test gratuito proceden del manual oficial público del CCSE.</div>
 </div>
@@ -322,6 +324,7 @@ const I18N = {
     cta1:"Hacer el test gratuito de 10 preguntas", cta2:"Ver la preparación completa",
     p1:"Audio primero", p2:"ES · FR · EN", p3:"Plan hasta tu examen", p4:"Pago único: <span class='nw'>24,99 €</span>",
     anchor:'Repetir los dos exámenes cuesta más de <b>220 €</b> en tasas. Prepararte bien cuesta <b>24,99 €</b>, una sola vez.',
+    pronto_ar:"Próximamente también en árabe · <span lang='ar' dir='rtl'>قريباً بالعربية أيضاً</span>",
     disc1:"⚠️ Sitio independiente, en fase de validación. Sin afiliación con el Instituto Cervantes ni con ningún organismo oficial. Las preguntas del test gratuito proceden del manual oficial público del CCSE.",
     how_t:"¿Por qué un plan combinado?",
     how_lead:"La mayoría de candidatos prepara cada examen por su lado, con materiales gratuitos pero sueltos. El problema no es la información: es el orden, la constancia y practicar en condiciones reales.",
@@ -366,6 +369,7 @@ const I18N = {
     cta1:"Faire le test gratuit de 10 questions", cta2:"Voir la préparation complète",
     p1:"Audio d'abord", p2:"ES · FR · EN", p3:"Plan jusqu'à ton examen", p4:"Paiement unique : <span class='nw'>24,99 €</span>",
     anchor:'Repasser les deux examens coûte plus de <b>220 €</b> de frais. Bien te préparer coûte <b>24,99 €</b>, une seule fois.',
+    pronto_ar:"Bientôt aussi en arabe · <span lang='ar' dir='rtl'>قريباً بالعربية أيضاً</span>",
     disc1:"⚠️ Site indépendant, en phase de validation. Sans affiliation avec l'Instituto Cervantes ni aucun organisme officiel. Les questions du test gratuit proviennent du manuel officiel public du CCSE.",
     how_t:"Pourquoi un plan combiné ?",
     how_lead:"La plupart des candidats préparent chaque examen séparément, avec des matériaux gratuits mais éparpillés. Le problème n'est pas l'information : c'est l'ordre, la régularité et l'entraînement en conditions réelles.",
